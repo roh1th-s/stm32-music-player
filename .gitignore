@@ -1,0 +1,32 @@
+# =========================================
+# STM32CubeIDE / Eclipse project
+# =========================================
+
+# Build folders
+Debug/
+Release/
+build/
+
+# Eclipse / STM32CubeIDE metadata
+.settings/
+.metadata/
+.loadfile
+*.launch
+
+# Dependences / object files
+*.o
+*.d
+*.su
+
+# Binaries
+*.elf
+*.bin
+*.hex
+*.map
+*.list
+
+# Backup / temp
+*.tmp
+*.bak
+*.swp
+*~
